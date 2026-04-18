@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+       <head>
+              <title>Jiraya's Portfolio</title>
+              <h1>Jiraya's 1<sup>st</sup> Voyage</h1>
+              <style>
+                     h1{text-align: center;
+                       background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPXfuFaaYPo3otCvssqUdyMbr7jDn0zjC2yw&s);
+                       background-color: aqua;}
+                     body{background-color: chartreuse;}
+              </style>
+       </head>
+       <body>
+              <p>This is a portfolio containing Jiraya's photo collection of what he took while on his long jourenet.Jiraya the wandering sage with a taste for the unusual found his true artistic voice not only in story telling but through the lrns of the camera. His photo portfolio a curious yet captivating collection,is devoted almost entirely to frogs-creatures he regards as symbols of patience, transformtion, and quiet wisdom.Each image captures them in moments of stillnes or sudden motion:perched on dew-covered leaves at dawn,leaping through ripples of water,or blending seamelessley into their surroundings.</p>
+              <h2>Frog pictures</h2>
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKBSObNX3Vg3ZWVle5mTce2FHa01361K3m3Q&s" width="500" height="500">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFAVuit_9J7ChevNWV9uKdFN4k7ee-r1XvNQ&s" width="500" height="500">
+       </body>
+</html> 
+
